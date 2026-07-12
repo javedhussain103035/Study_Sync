@@ -30,7 +30,7 @@ public class DataSeeder {
             // ── Users ────────────────────────────────────────────────────────
             User alice = userRepo.save(User.builder()
                     .name("Alice Johnson").email("alice@example.com")
-                    .password(encoder.encode("password123"))
+                    .password(encoder.encode("password1234"))
                     .department("Computer Science").bio("Love algorithms!")
                     .role(User.Role.STUDENT).build());
 
